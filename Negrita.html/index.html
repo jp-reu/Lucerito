@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan & Lucero 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CORAZONES FLOTANTES -->
+    <div class="corazones">
+        <span>💙</span>
+        <span>✨</span>
+        <span>💙</span>
+        <span>🐾</span>
+        <span>💙</span>
+        <span>✨</span>
+    </div>
+
+    <!-- PORTADA -->
+    <section class="inicio">
+
+        <div class="nube nube1"></div>
+        <div class="nube nube2"></div>
+
+        <div class="perrito">🐶</div>
+
+        <p class="pequeno">Una pequeña página para...</p>
+
+        <h1>Juan <span>♥</span> Lucero</h1>
+
+        <p class="fecha">Desde el 15 de agosto de 2025</p>
+
+        <button onclick="bajar()">Nuestra historia ↓</button>
+
+    </section>
+
+
+    <!-- HISTORIA -->
+    <section class="historia" id="historia">
+
+        <p class="etiqueta">NUESTRA HISTORIA</p>
+
+        <h2>Un día comenzó todo 💙</h2>
+
+        <p class="texto">
+            Desde el 15 de agosto de 2025 comenzó una historia, nuestra historia
+            que poco a poco se fue llenando de momentos especiales, momentos bonitos,
+            risas, recuerdos y mucho cariño pero sobre todo amor.
+        </p>
+
+        <div class="tarjeta-fecha">
+
+            <div class="huella">🐾</div>
+
+            <h3>15 • 08 • 2025</h3>
+
+            <p>El comienzo de nuestra historia</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTADOR -->
+    <section class="contador">
+
+        <p class="etiqueta">TIEMPO JUNTOS</p>
+
+        <h2>Desde que comenzó nuestra historia 💙</h2>
+
+        <div class="contador-grid">
+
+            <div class="tiempo">
+                <strong id="dias">0</strong>
+                <span>Días</span>
+            </div>
+
+            <div class="tiempo">
+                <strong id="horas">0</strong>
+                <span>Horas</span>
+            </div>
+
+            <div class="tiempo">
+                <strong id="minutos">0</strong>
+                <span>Minutos</span>
+            </div>
+
+            <div class="tiempo">
+                <strong id="segundos">0</strong>
+                <span>Segundos</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERÍA -->
+    <section class="galeria">
+
+        <p class="etiqueta">NUESTROS RECUERDOS</p>
+
+        <h2>Momentos que guardamos 💙</h2>
+
+        <div class="fotos">
+
+            <div class="foto">
+                <img src="fotos/foto 1.jpeg" alt="Nuestro recuerdo">
+                <p>Un momento especial ✨</p>
+            </div>
+
+            <div class="foto">
+                <img src="fotos/foto 2.jpeg" alt="Nuestro recuerdo">
+                <p>Otro recuerdo bonito 💙</p>
+            </div>
+
+            <div class="foto">
+                <img src="fotos/foto 3.jpeg" alt="Nuestro recuerdo">
+                <p>Siempre juntos 🐾</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARTA SECRETA -->
+    <section class="carta">
+
+        <div class="carta-contenedor">
+
+            <div class="sobre">💌</div>
+
+            <h2>Hay algo para ti...</h2>
+
+            <p>
+                Tengo una pequeña sorpresa que puedes descubrir.
+            </p>
+
+            <button onclick="abrirCarta()">
+                Abrir carta 💙
+            </button>
+
+            <div id="mensaje" class="mensaje">
+
+                <h3>Para Lucero 💙</h3>
+
+                <p>
+                    Gracias por formar parte de mi vida, llegar a ella y por todos
+                    los momentos que hemos compartido.
+
+                    <br><br>
+
+                    Espero que podamos seguir creando muchos momentos bonitos,
+                    riéndonos juntos y viviendo nuevas experiencias y aventuras.
+
+                    <br><br>
+
+                    Esta página es solamente una pequeña forma de
+                    recordarte lo importante que eres para mí. 🐶💙
+
+                    <br><br>
+
+                    — Juan
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MÚSICA -->
+    <section class="musica">
+
+        <p class="etiqueta">NUESTRA CANCIÓN</p>
+
+        <h2>Un poquito de música 🎵</h2>
+
+       
+
+        <button onclick="reproducirMusica()" id="botonMusica">
+            ▶ Reproducir canción
+        </button>
+
+        <audio id="audio">
+            <source src="musica/Manuel Medrano - Donde Nadie Pueda Ir.mp3" type="audio/mpeg">
+        </audio>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <footer>
+
+        <div>🐶 💙 🐾</div>
+
+        <h2>Juan & Lucero</h2>
+
+        <p>
+            Una historia que comenzó el 15/08/2025
+        </p>
+
+        <p class="final">
+            Hecho con mucho amor 💙
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
